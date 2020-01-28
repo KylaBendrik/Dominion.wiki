@@ -14,7 +14,7 @@ My main goal with [this branch](https://github.com/KylaBendrik/Dominion/tree/exp
 
 # Player Class
 ## initialize
-_Gets the player ready to start the game._
+_Gets the player ready to start the game_
 1. Initialize instance variables:
 * Number of actions (set at 0, since this is set at the beginning of the turn)
 * Empty draw_pile
@@ -23,3 +23,8 @@ _Gets the player ready to start the game._
 2. Adds 7 :coppers and 3 :estates directly to the draw_pile
 3. Shuffles the draw_pile
 4. Draw 5 cards to be ready for the turn.
+## add_card(card, location = @discard_pile)
+_Adds a card to a location_
+Most of the time, when the player adds a card, they will have just purchased it, so it should go directly to their discard pile. However, occasionally a card tells the player to add that card to the players hand or to their draw pile.
+## draw(num = 1)
+_Takes a num of cards from the draw pile and adds them to the hand_
