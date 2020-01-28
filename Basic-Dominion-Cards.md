@@ -17,14 +17,17 @@ Victory: 1
 Cost: 2
 
 ## Actions
-### Village (implemented in experiment1)
-Action:
-* +2 actions
-* +1 card
-Cost: 3
 ### Market (implemented in experiment1)
 Action: 
 * +1 action
 * +1 card
 * +1 buy
 Treasure: 1
+### Smithy (implemented in experiment1)
+Action:
+* +3 cards
+### Village (implemented in experiment1)
+Action:
+* +2 actions
+* +1 card
+Cost: 3
