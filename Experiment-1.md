@@ -11,3 +11,15 @@ My main goal with [this branch](https://github.com/KylaBendrik/Dominion/tree/exp
 * beth.play(:village)
 * beth.buy(:estate)
 * beth.end_turn
+
+# Player Class
+## initialize
+_Gets the player ready to start the game._
+1. Initialize instance variables:
+* Number of actions (set at 0, since this is set at the beginning of the turn)
+* Empty draw_pile
+* Empty discard_pile
+* Empty hand
+2. Adds 7 :coppers and 3 :estates directly to the draw_pile
+3. Shuffles the draw_pile
+4. Draw 5 cards to be ready for the turn.
