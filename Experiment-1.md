@@ -28,12 +28,16 @@ _Adds a card to a location_
 Most of the time, when the player adds a card, they will have just purchased it, so it should go directly to their discard pile. However, occasionally a card tells the player to add that card to the players hand or to their draw pile.
 ## discard(array_of_cards)
 _Removes an array of cards from the hand, adds to discard pile_
-`array_of_cards.each do  |card|`
-  `@hand -= [card]`
-  `@discard_pile.push(card)`
-`end`
+
+`array_of_cards.each do  |card|
+  @hand -= [card]
+  @discard_pile.push(card)
+end`
 ## draw(num = 1)
 _Takes a num of cards from the draw pile and adds them to the hand_
 ## new_turn
 _"main" method, going through the steps involved to start your turn_
 This method assumes that you've already got your cards ready.
+### end turn
+Discard everything left in your hand
+Draw 5
