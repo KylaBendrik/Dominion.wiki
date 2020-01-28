@@ -1,5 +1,5 @@
 # Goals
-My main goal with this branch is to try having most of the program in the Player class, somewhat replicating the experience of playing the game in real life:
+My main goal with [this branch](https://github.com/KylaBendrik/Dominion/tree/experiment1) is to try having most of the program in the Player class, somewhat replicating the experience of playing the game in real life:
 ### Real life
 * Beth plays a Village
 * Beth buys an Estate
