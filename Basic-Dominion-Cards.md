@@ -1,11 +1,22 @@
+## Treasures
 ### Copper (implemented in experiment1)
 Treasure: 1
 Cost: 0
 
+### Silver (implemented in experiment1)
+Treasure: 2
+Cost: 3
+
+### Gold (implemented in experiment1)
+Treasure: 3
+Cost: 6
+
+## Victory
 ### Estate (implemented in experiment1)
 Victory: 1
 Cost: 2
 
+## Actions
 ### Village (implemented in experiment1)
 Action:
 * +2 actions
